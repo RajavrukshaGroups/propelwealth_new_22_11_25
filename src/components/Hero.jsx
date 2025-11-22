@@ -14,6 +14,7 @@ const AnimatedGraph = () => {
           <stop offset="0%" stopColor="#4f46e5" />
           <stop offset="100%" stopColor="#f59e0b" />
         </linearGradient>
+        
 
         <linearGradient id="fillGradient" x1="0" x2="0" y1="0" y2="1">
           <stop offset="0%" stopColor="rgba(79,70,229,0.25)" />
